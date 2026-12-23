@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Css Angel Varela</title>
+    <link rel="stylesheet" href="./estilos_youtube.css">
+  </head>
+  <body>
+    <!--Barra superior de navegacion-->
+    <nav>
+      <!--Parte izquierda menu hamburguesa-->
+      <section class="secciones">
+        <button id="hamburguesa">
+          <img src="./imagenes/hamburguesa.svg" alt="barra-hamburguesa" class="icono">
+        </button>
+        <img src="./imagenes/youtube-logo.svg" alt="logo" id="logo">
+      </section>
+
+      <!--Centro, buscador y microfono-->
+      <section class="secciones centro">
+        <div class="busca">
+          <input class="buscador" placeholder="Buscar">
+          <button id="boton">
+            <img src="./imagenes/lupa.svg" alt="Lupa" class="lupa">
+          </button>
+        </div>
+        <button id="microfono">
+          <img src="./imagenes/microfono.svg" alt="microfono" class="icono">
+        </button>
+      </section>
+
+      <!--Derecha, crear, notificaciones y perfil-->
+      <section class="secciones derecha">
+        <button id="crea">
+          <img src="./imagenes/mas.svg" alt="mas" class="icono">Crear
+        </button>
+      
+        <button id="campana">
+          <img src="./imagenes/campanita.svg" alt="campanita" class="icono">
+        </button>
+      
+        <img src="./imagenes/perfil.jpg" alt="perfil" id="perfil">
+      </section>
+    </nav>
+
+    <!--Parte principal, barra lateral y contenido-->
+    <div class="layout">
+      <!--Barra lateral izquierda-->
+      <aside class="barra"> 
+        <div class="botones-arriba"> 
+          <button id="casita" class="izquierdo">
+            <img src="./imagenes/casita.svg" alt="casa" class="icono">Principal
+          </button>
+
+          <button class="izquierdo">
+            <img src="./imagenes/shorts.svg" alt="short" class="icono">Shorts
+          </button>
+          
+          <button class="izquierdo flecha">
+            <div class="grupo-flechita">
+              <img src="./imagenes/tu.svg" alt="tu"class="icono">Tú
+            </div>
+            <img src="./imagenes/flechita.svg" alt="flecha"class="icono sombreado-flecha">
+          </button>
+          
+          <button class="izquierdo flecha" >
+            <div class="grupo-flechita">
+              <img src="./imagenes/suscripciones.svg" alt="suscripciones"class="icono">Suscripciones
+            </div>
+            <img src="./imagenes/flechita.svg" alt="flecha"class="icono sombreado-flecha">
+          </button>
+          
+          <button class="izquierdo flecha">
+            <div class="grupo-flechita">
+              <img src="./imagenes/tres_puntos.svg" alt="mas"class="icono">Más
+            </div>
+            <img src="./imagenes/flechita.svg" alt="flecha"class="icono sombreado-flecha">
+          </button>    
+        </div>
+
+        <!--Enlaces de abajo-->
+        <div class="escrito-abajo">
+          <a href="#">Condiciones</a>
+          <a href="#">Privacidad</a>
+          <a href="#">Más</a>
+        </div>
+      </aside>
+
+      <!--Contenido Principal-->
+      <div class="contenido">
+        <!--Barra de categorías-->
+        <section class="categorias">
+          <button class="activado">Todos</button>
+          <button class="categoria">Música</button>
+          <button class="categoria">Mixes</button>
+          <button class="categoria">Videojuegos</button>
+          <button class="categoria">En tiempo real</button>
+          <button class="categoria">La Liga</button>
+          <button class="categoria">PlayQuiz: Juego de Pregutas</button>
+          <button class="categoria">Reguetón</button>
+          <button class="categoria">Trivia</button>
+          <button class="categoria">Podcast</button>
+          <img src="./imagenes/flechita-dere.svg" alt="flecha-derecha"class="siguiente">
+        </section>
+        <main class="videos">
+          <div class="cuadro-video" id="video-uno">
+            <!--Miniatura-->
+            <div class="caja-miniatura">
+              <img src="./imagenes/video 1.avif" alt="video 1" class="miniatura">
+              <p class="tiempo">9:58</p>
+            </div>
+            <!--Info-->
+            <div class="info">
+              <img src="./imagenes/foto perfil 1.jpg" alt="canal" class="foto-canal">
+          
+              <div class="textos">
+                <h2>Pasapalabra de Los Clásicos de Disney 🏰🐭✨ - ¡Completa el Rosco!</h2>
+                <p>Test Pop ▷ 426 k hace 6 m</p>
+              </div>
+
+              <!--Puntos verticales-->
+              <img src="./imagenes/tres-puntos-verticales.svg" alt="tres-puntos-verticales"class="tres-puntos">
+            </div>
+          </div>
+          <div class="cuadro-video" id="video-dos">
+            <!--Miniatura-->
+            <div class="caja-miniatura">
+              <img src="./imagenes/video 2.avif" alt="video 2" class="miniatura">
+              <p class="tiempo">18:50</p>
+            </div>
+            <!--Info-->
+            <div class="info">
+              <img src="./imagenes/foto perfil 2.jpg" alt="canal" class="foto-canal">
+          
+              <div class="textos">
+                <h2>¿Eres un verdadero FILÓSOFO? 🏛️ 60 Preguntas de Filosofía</h2>
+                <p>Hipo Clips - Test Divertidos ▷ 2.1 k hace 1 día</p>
+               </div>
+
+              <!--Puntos verticales-->
+              <img src="./imagenes/tres-puntos-verticales.svg" alt="tres-puntos-verticales"class="tres-puntos">
+            </div>
+          </div>
+          <div class="cuadro-video" id="video-tres">
+            <!--Miniatura-->
+            <div class="caja-miniatura">
+              <img src="./imagenes/video 3.avif" alt="video 3" class="miniatura">
+              <p class="tiempo">4:59</p>
+            </div>
+            <!--Info-->
+            <div class="info">
+              <img src="./imagenes/foto perfil 3.jpg" alt="canal" class="foto-canal">
+          
+              <div class="textos">
+                <h2>IShowSpeed - World Cup (Champions) [Official Music Video]</h2>
+                <p>IShowSpeed ▷ 139 M hace 6 m</p>
+               </div>
+
+              <!--Puntos verticales-->
+              <img src="./imagenes/tres-puntos-verticales.svg" alt="tres-puntos-verticales"class="tres-puntos">
+            </div>
+          </div>
+          <div class="cuadro-video" id="video-cuatro">
+            <!--Miniatura-->
+            <div class="caja-miniatura">
+              <img src="./imagenes/video 4.avif" alt="video 4" class="miniatura">
+              <p class="tiempo">18:35</p>
+            </div>
+            <!--Info-->
+            <div class="info">
+              <img src="./imagenes/foto perfil 4.jpg" alt="canal" class="foto-canal">
+          
+              <div class="textos">
+                <h2>El MEJOR Matemático de la HISTORIA… es GÖDEL</h2>
+                <p>Einstickman ▷ 49 k hace 9 días</p>
+              </div>
+
+              <!--Puntos verticales-->
+              <img src="./imagenes/tres-puntos-verticales.svg" alt="tres-puntos-verticales"class="tres-puntos">
+            </div>
+          </div>
+          <div class="cuadro-video" id="video-cinco">
+            <!--Miniatura-->
+            <div class="caja-miniatura">
+              <img src="./imagenes/video 5.avif" alt="video 5" class="miniatura">
+              <p class="tiempo">14:02</p>
+            </div>
+            <!--Info-->
+            <div class="info">
+              <img src="./imagenes/foto perfil 5.jpg" alt="canal" class="foto-canal">
+          
+              <div class="textos">
+                <h2>Salva 1 Cancion Por Cada Categoría🔥🤔🎮 ¿Cual Es Tu favorita? PARTE 5</h2>
+                <p>BRAHYMUSIC ▷ 5.9 k hace 3 días</p>
+              </div>
+
+              <!--Puntos verticales-->
+              <img src="./imagenes/tres-puntos-verticales.svg" alt="tres-puntos-verticales"class="tres-puntos">
+            </div>
+          </div>
+          <div class="cuadro-video" id="video-seis">
+            <!--Miniatura-->
+            <div class="caja-miniatura">
+              <img src="./imagenes/video 6.avif" alt="video 6" class="miniatura">
+              <p class="tiempo">11:53</p>
+            </div>
+            <!--Info-->
+            <div class="info">
+              <img src="./imagenes/foto perfil 6.jpg" alt="canal" class="foto-canal">
+          
+              <div class="textos">
+                <h2>Puede Claude Crear FIFA desde Cero?</h2>
+                <p>Donovish ▷ 180 k hace 8 días</p>
+              </div>
+
+              <!--Puntos verticales-->
+              <img src="./imagenes/tres-puntos-verticales.svg" alt="tres-puntos-verticales"class="tres-puntos">
+            </div>
+          </div>
+        </main>
+        <!--Shorts-->
+        <section class="seccion-shorts">
+          <div class="parte-arriba-shorts">
+            <div class="titulo-short">
+              <img src="./imagenes/shorts-rojo.svg" alt="short-rojo" class="icono">
+              <h2>Shorts</h2>
+            </div>
+            <img src="./imagenes/tres-puntos-verticales.svg" alt="tres-puntos" class="tres-puntos">
+          </div>
+
+          <div class="shorts">
+            <!--Short 1-->
+            <div class="cuadro-short" id="short-uno">
+              <img src="./imagenes/short1.avif" alt="short-uno" class="miniatura-short">
+              <div class="info-short">
+                <div class="texto-short">
+                  <h3>🤣OTROS CHISTES RESCATADOS EN EL DOBLAJE…</h3>
+                  <p>5.4 M de vistas</p>
+                </div>
+                <img src="./imagenes/tres-puntos-verticales.svg" alt="tres-puntos" class="tres-puntos">
+              </div>
+            </div>
+            <!--Short 2-->
+            <div class="cuadro-short" id="short-dos">
+              <img src="./imagenes/short2.avif" alt="short-dos" class="miniatura-short">
+              <div class="info-short">
+                <div class="texto-short">
+                  <h3>Portugal vs Argentina 2067 World Cup Final 🤯…</h3>
+                  <p>670 k vistas</p>
+                </div>
+                <img src="./imagenes/tres-puntos-verticales.svg" alt="tres-puntos" class="tres-puntos">
+              </div>
+            </div>
+            <!--Short 3-->
+            <div class="cuadro-short" id="short-tres">
+              <img src="./imagenes/short3.avif" alt="short-tres" class="miniatura-short">
+              <div class="info-short">
+                <div class="texto-short">
+                  <h3>#fypシ #explore</h3>
+                  <p>1.2 M de vistas</p>
+                </div>
+                <img src="./imagenes/tres-puntos-verticales.svg" alt="tres-puntos" class="tres-puntos">
+              </div>
+            </div>
+            <!--Short 4-->
+            <div class="cuadro-short" id="short-cuatro">
+              <img src="./imagenes/short4.avif" alt="short-cuatro" class="miniatura-short">
+              <div class="info-short">
+                <div class="texto-short">
+                  <h3>Los Peores Jugadores de los Mejores Equipos</h3>
+                  <p>812 k vistas</p>
+                </div>
+                <img src="./imagenes/tres-puntos-verticales.svg" alt="tres-puntos" class="tres-puntos">
+              </div>
+            </div>
+            <!--Shorts 5-->
+            <div class="cuadro-short" id="short-cinco">
+              <img src="./imagenes/short5.avif" alt="short-cinco" class="miniatura-short">
+              <div class="info-short">
+                <div class="texto-short">
+                  <h3>EN ESTE PUEBLO, CUANDO LLEGAS, SUENA TU CANCIÓN!!!</h3>
+                  <p>1.3 M de vistas</p>
+                </div>
+                <img src="./imagenes/tres-puntos-verticales.svg" alt="tres-puntos" class="tres-puntos">
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>

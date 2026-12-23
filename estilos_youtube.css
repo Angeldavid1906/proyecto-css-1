@@ -1,0 +1,647 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*Variables*/
+:root{
+  --color-borde:#313131;
+  --color-boton:#282828;
+  --color-blanco:#f4f4f4;
+  --color-fondo: #0f0f0f;
+  --color-hover: rgba(163, 154, 154, 0.26);
+}
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+body{
+  background-color: var(--color-fondo);
+}
+
+/*Clase general para iconos*/
+.icono{
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+/*Barra Superior*/
+nav{
+  display: grid;
+  align-items: center;
+  grid-template-columns: 25% 50% 25%;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: 59px;
+  background-color: rgba(15, 15, 15, 0.85);
+}
+
+.secciones{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.centro{
+  justify-content: center;
+}
+
+.derecha{
+  justify-content: right;
+}
+
+#hamburguesa{
+  background-color: transparent;
+  border: none;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+#hamburguesa:hover{
+  background-color: var(--color-hover);
+}
+
+#logo{
+  height: 20px;
+  cursor: pointer;
+}
+
+/*Buscador*/
+.busca{
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--color-borde);
+  border-radius: 50px;
+  background-color: rgb(24,23,23);
+  max-width: 550px;
+  width: 100%;
+  min-width: 0;
+}
+
+.buscador{
+  width: 100%;
+  background-color: transparent;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  outline: none;
+  min-width: 0;
+}
+
+.buscador::placeholder{
+  color: #6b6b6b;
+}
+
+#boton{
+  background-color: var(--color-boton);
+  border: none;
+  border-left: 1px solid var(--color-borde);
+  padding: 10px 18px;
+  cursor: pointer;
+  border-radius: 0 50px 50px 0;
+}
+
+.lupa{
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+#microfono{
+  background-color: var(--color-boton);
+  border: none;
+  padding: 8px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+#microfono:hover{
+  background-color: var(--color-hover);
+}
+
+/*Crear, campanita y perfil*/
+#crea{
+  display: flex;
+  background-color: var(--color-boton);
+  border: none;
+  padding:6px 14px;
+  border-radius: 50px;
+  cursor: pointer;
+  align-items: center;
+  color: var(--color-blanco);
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+#crea:hover{
+  background-color: var(--color-hover);
+}
+
+#campana{
+  background-color: transparent;
+  border: none;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+#campana:hover{
+  background-color:var(--color-hover);
+}
+
+#perfil{
+  height: 35px;
+  width: 35px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/*Layout principal*/
+.layout{
+  display: flex;
+}
+
+/*Bara lateral*/
+.barra{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 3px;
+  padding: 6px;
+  height: 90vh;
+  position: sticky;
+  top: 64px;
+}
+
+.botones-arriba{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.izquierdo{
+  display: flex;
+  background-color: var(--color-fondo);
+  border: none;
+  padding:6px 20px;
+  border-radius: 50px;
+  cursor: pointer;
+  align-items: center;
+  color: var(--color-blanco);
+  gap: 20px;
+  font-size: 15px;
+  width: 220px;
+}
+
+.izquierdo:hover{
+  background-color: var(--color-hover);
+}
+
+#casita{
+  background-color: var(--color-boton);
+}
+
+.flecha{
+  justify-content: space-between;
+}
+
+.grupo-flechita{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.sombreado-flecha:hover{
+  background-color: var(--color-hover);
+  border-radius: 15px;
+}
+
+/*Enlaces de abajo*/
+.escrito-abajo{
+  display: flex;
+  gap: 10px;
+  padding: 10px 15px;
+}
+
+.escrito-abajo a{
+  color: rgb(150, 150,150);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/*Barra de categorias*/
+.categorias{
+  display: flex;
+  gap: 10px;
+  padding: 6px 0;
+  align-items: center;
+  overflow: auto;
+  position: sticky;
+  top: 58px;
+  z-index: 10;
+  background-color: rgba(15, 15, 15, 0.85);
+}
+
+.categoria{
+  background-color: var(--color-boton);
+  color: var(--color-blanco);
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.categoria:hover{
+  background-color: var(--color-hover);
+}
+
+.activado{
+  background-color: var(--color-blanco);
+  color: black;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.siguiente{
+  background-color: transparent;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.siguiente:hover{
+  background-color: var(--color-hover);
+}
+
+.contenido{
+  width: 100%;
+  padding: 0 20px;
+  min-width: 0;
+}
+
+/*Seccion videos*/
+.videos{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 4px;
+  padding: 15px 0;
+}
+
+.cuadro-video{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+#video-uno:hover{
+  background-color: #131931;
+}
+
+#video-dos:hover{
+  background-color: #132531;
+}
+
+#video-tres:hover{
+  background-color: #321613;
+}
+
+#video-cuatro:hover{
+  background-color: #2a182e;
+}
+
+#video-cinco:hover{
+  background-color: #331419;
+}
+
+#video-seis:hover{
+  background-color: #171d2d;
+}
+
+.miniatura{
+  width: 100%;
+  border-radius: 12px;
+  cursor: pointer;
+  display: block;
+}
+
+.caja-miniatura{
+  position: relative;
+}
+
+.tiempo{
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: var(--color-blanco);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.info{
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 12px;
+}
+
+.foto-canal{
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.textos h2{
+  color: var(--color-blanco);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.textos p{
+  color: rgb(150, 150,150);
+  font-size: 14px;
+  cursor: pointer;
+  padding: 4px 0;
+}
+
+.tres-puntos{
+  background-color: transparent;
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.tres-puntos:hover{
+  background-color: var(--color-hover);
+}
+
+/*Seccion Shorts*/
+.seccion-shorts{
+  padding: 20px 0;
+}
+
+.parte-arriba-shorts{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+
+.titulo-short{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-blanco);
+  font-size: 14px;
+}
+
+.shorts{
+  display: grid;
+  grid-template-columns: repeat(5,1fr);
+  gap: 4px;
+}
+
+.cuadro-short{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.miniatura-short{
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+}
+
+.info-short{
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+}
+
+.texto-short h3{
+  color: var(--color-blanco);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.texto-short p{
+  color: rgb(150, 150,150);
+  font-size: 13px;
+  padding: 4px 0;
+}
+
+#short-uno:hover{
+  background-color: #19232d;
+}
+
+#short-dos:hover{
+  background-color: #2e1f18;
+}
+
+#short-tres:hover{
+  background-color: #2e1f18;
+}
+
+#short-cuatro:hover{
+  background-color: #2e181b;
+}
+
+#short-cinco:hover{
+  background-color: #18222e;
+}
+
+/*Para laptops*/
+@media only screen and (max-width:1200px){
+  nav{
+    grid-template-columns: auto 1fr auto;
+    gap: 10px;
+  }
+
+  .izquierdo{
+    font-size: 0;
+    gap: 0;
+    width: auto;
+    justify-content: center;
+    padding: 10px;
+    border-radius: 12px;
+  }
+
+  .grupo-flechita{
+    gap: 0;
+  }
+
+  .sombreado-flecha{
+    display: none;
+  }
+
+  .escrito-abajo{
+    display: none;
+  }
+
+  .videos{
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .shorts{
+    grid-template-columns: repeat(3,1fr);
+  }
+}
+
+/*Para tablets algo mas pequeñas*/
+@media only screen and (max-width: 992px){
+  nav{
+    padding: 10px 14px;
+  }
+
+  .contenido{
+    padding: 0 14px;
+  }
+
+  .buscador{
+    padding: 10px 14px;
+  }
+}
+
+@media only screen and (max-width:768px){
+  .barra{
+    display: none;
+  }
+
+  .contenido{
+    padding: 0 12px;
+  }
+
+  nav{
+    padding: 10px 10px;
+    gap: 6px;
+  }
+
+  .secciones{
+    gap: 6px;
+  }
+
+  #logo{
+    height: 18px;
+  }
+
+  #crea{
+    padding: 6px 10px;
+    font-size: 13px;
+    gap: 6px;
+  }
+
+  .shorts{
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+/*Telefonos*/
+@media only screen and (max-width:600px){
+  nav{
+    grid-template-columns: 1fr auto auto;
+    height: 56px;
+    padding: 8px 10px;
+    gap: 4px;
+  }
+
+  .categorias{
+    top: 56px;
+  }
+
+  .secciones{
+    gap: 4px;
+  }
+
+  .icono{
+  width: 20px;
+  height: 20px;
+  }
+
+  #hamburguesa{
+    padding: 6px;
+  }
+
+  .busca{
+    border: none;
+    background-color: transparent;
+    width: auto;
+  }
+
+  .buscador{
+    display: none;
+  }
+
+  #boton{
+    background-color: transparent;
+    border: none;
+    border-radius: 50%;
+    padding: 6px;
+  }
+
+  #boton:hover{
+    background-color: var(--color-hover);
+  }
+
+  #microfono{
+    background-color: transparent;
+    padding: 6px;
+  }
+
+  #crea{
+    padding: 6px 10px;
+    font-size: 12px;
+    gap: 4px;
+  }
+
+  #campana{
+    padding: 6px;
+  }
+
+  #perfil{
+    width: 28px;
+    height: 28px;
+  }
+
+  .videos{
+    grid-template-columns: 1fr;
+  }
+
+  .shorts{
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+/*Telefonos muy pequeños*/
+@media only screen and (max-width:380px){
+  #microfono{
+    display: none;
+  }
+
+  .shorts{
+    grid-template-columns: 1fr;
+  }
+}
